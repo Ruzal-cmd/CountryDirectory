@@ -1,0 +1,12 @@
+[
+  { "Name": "Россия", "Capital": "Москва", "Continent": "Европа", "PopulationMillions": 146.2, "AreaKm2": 17098246 },
+  { "Name": "Китай", "Capital": "Пекин", "Continent": "Азия", "PopulationMillions": 1410, "AreaKm2": 9596961 },
+  { "Name": "Индия", "Capital": "Нью-Дели", "Continent": "Азия", "PopulationMillions": 1428, "AreaKm2": 3287263 },
+  { "Name": "Германия", "Capital": "Берлин", "Continent": "Европа", "PopulationMillions": 84.4, "AreaKm2": 357592 },
+  { "Name": "Франция", "Capital": "Париж", "Continent": "Европа", "PopulationMillions": 68.2, "AreaKm2": 551695 },
+  { "Name": "Бразилия", "Capital": "Бразилиа", "Continent": "Южная Америка", "PopulationMillions": 216.4, "AreaKm2": 8515767 },
+  { "Name": "Канада", "Capital": "Оттава", "Continent": "Северная Америка", "PopulationMillions": 40.1, "AreaKm2": 9984670 },
+  { "Name": "Египет", "Capital": "Каир", "Continent": "Африка", "PopulationMillions": 112.7, "AreaKm2": 1002450 },
+  { "Name": "Австралия", "Capital": "Канберра", "Continent": "Австралия и Океания", "PopulationMillions": 26.6, "AreaKm2": 7692024 },
+  { "Name": "Япония", "Capital": "Токио", "Continent": "Азия", "PopulationMillions": 123.3, "AreaKm2": 377975 }
+]
